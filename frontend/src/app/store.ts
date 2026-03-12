@@ -1,8 +1,9 @@
 import {configureStore} from '@reduxjs/toolkit';
+import {homeReducer} from '../features/Home/store/homeSlice.ts';
 
 const store = configureStore({
     reducer: {
-
+        links: homeReducer,
     }
 });
 

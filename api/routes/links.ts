@@ -26,7 +26,7 @@ linksRouter.post('/', async (req: Request, res: Response, next: NextFunction) =>
         while (exist) {
             shortUrl = generator(7);
 
-            const link = await Link.findOne({ url: shortUrl });
+            const link = await Link.findOne({ shortUrl: shortUrl });
 
             if (!link) {
                 exist = false;

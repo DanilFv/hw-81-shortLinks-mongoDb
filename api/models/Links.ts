@@ -4,6 +4,7 @@ const LinkSchema = new mongoose.Schema({
     shortUrl: {
         type: String,
         required: true,
+        unique: true,
     },
     originalUrl: {
         type: String,
